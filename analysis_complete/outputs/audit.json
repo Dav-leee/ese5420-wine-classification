@@ -1,0 +1,11 @@
+{
+  "complete_conditions": 121,
+  "outer_fits": 24300,
+  "total_prediction_records": 996800,
+  "unique_zero_noise_fits": 300,
+  "majority_rate": 0.398876404494382,
+  "old_zero_noise_predictions_match": true,
+  "bootstrap_samples": 10000,
+  "bootstrap_seed": 5422,
+  "note": "Zero-noise predictions are broadcast across seeds only to form paired differences. Wine intervals are conditional percentile intervals without refitting. Noise SD is across 20 draw-level means, not 400 independent experiments."
+}
